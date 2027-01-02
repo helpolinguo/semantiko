@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#183a6e"/>
+  <g stroke="#7fb3ff" stroke-opacity="0.45" stroke-width="10" fill="none">
+    <line x1="128" y1="154" x2="256" y2="112"/>
+    <line x1="384" y1="154" x2="256" y2="112"/>
+    <line x1="128" y1="358" x2="256" y2="400"/>
+    <line x1="384" y1="358" x2="256" y2="400"/>
+    <line x1="128" y1="154" x2="128" y2="358"/>
+    <line x1="384" y1="154" x2="384" y2="358"/>
+  </g>
+  <g fill="#7fb3ff" fill-opacity="0.78">
+    <circle cx="256" cy="112" r="14"/>
+    <circle cx="128" cy="154" r="12"/>
+    <circle cx="384" cy="154" r="12"/>
+    <circle cx="128" cy="358" r="12"/>
+    <circle cx="384" cy="358" r="12"/>
+    <circle cx="256" cy="400" r="14"/>
+  </g>
+  <text x="256" y="318" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="250" font-weight="700" fill="#faf9f6">S</text>
+</svg>
